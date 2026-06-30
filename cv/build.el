@@ -6,7 +6,7 @@
 
 ;; Author: Sidney PEPO <sidneypepo@disroot.org>
 
-;; Version: 20260622
+;; Version: 20260705
 ;; Keywords: webpage, curriculum vitae, cv, resume
 
 ;; This file is not part of GNU Emacs.
@@ -57,38 +57,79 @@
 (use-package org
   :custom
   (org-export-with-sub-superscripts '{})
+  (org-latex-default-packages-alist '())
+  (org-latex-packages-alist '("\\usepackage[utf8]{inputenc}
+\\usepackage[T1]{fontenc}
+\\usepackage{mathptmx}
+\\usepackage{graphicx,svg}
+\\usepackage{amsmath,amssymb,amsfonts}
+\\usepackage{pifont}
+\\usepackage{pmboxdraw}
+\\usepackage{subcaption}
 
-  :config
-  (add-to-list 'org-latex-packages-alist
-	       '("en" "babel" t nil) t)
-  (add-to-list 'org-latex-packages-alist
-	       '("" "multicol" t nil) t)
-  (add-to-list 'org-latex-packages-alist
-	       '("a4paper, top=19mm, left=12.925mm, right=12.925mm, bottom=43mm" "geometry" t nil) t)
-  (add-to-list 'org-latex-packages-alist
-	       '("" "titlesec" t nil) t)
-  (add-to-list 'org-latex-packages-alist
-	       '("" "indentfirst" t nil) t)
-  (add-to-list 'org-latex-packages-alist
-	       '("skip=1pt, indent=10pt" "parskip" t nil) t)
-  (add-to-list 'org-latex-packages-alist
-	       '("inline" "enumitem" t nil) t)
-  (add-to-list 'org-latex-packages-alist
-	       '("dvipsnames" "xcolor" t nil) t)
-  (add-to-list 'org-latex-packages-alist
-	       '("" "fontawesome5" t nil) t)
-  (add-to-list 'org-latex-packages-alist
-	       '("" "fdsymbol" t nil) t)
-  (add-to-list 'org-latex-packages-alist
-	       '"
-\\titleformat*{\\section}{\\normalfont\\normalsize\\centering\\scshape}
+\\usepackage[AUTO, en]{babel}
+\\usepackage[a4paper, top=19mm, left=12.925mm, right=12.925mm, bottom=43mm]{geometry}
+\\usepackage{eso-pic}
+\\usepackage{titlesec}
+\\usepackage{multicol}
+\\usepackage{indentfirst}
+\\usepackage[skip=1pt, indent=10pt]{parskip}
+\\usepackage[inline]{enumitem}
+\\usepackage{caption}
+\\usepackage[square,numbers]{natbib}
+\\usepackage{hyperref}
+\\usepackage{minted}
+
+\\usepackage[dvipsnames]{xcolor}
+\\usepackage{fontawesome5}
+\\usepackage{fdsymbol}
+
+\\newcommand{\\placetextbox}[4]{
+  \\setbox0=\\hbox{#4}
+  \\AddToShipoutPictureFG*{
+    \\if#3r
+      \\put(\\LenToUnit{\\paperwidth-#1},\\LenToUnit{\\paperheight-#2}){\\vtop{{\\null}\\makebox[0pt][r]{\\begin{tabular}{r}#4\\end{tabular}}}}
+    \\else
+      \\put(\\LenToUnit{#1},\\LenToUnit{\\paperheight-#2}){\\vtop{{\\null}\\makebox[0pt][l]{\\begin{tabular}{l}#4\\end{tabular}}}}
+    \\fi
+  }
+}
+
+\\titleformat*{\\section}{\\normalfont \\normalsize \\centering \\scshape}
 \\titlespacing*{\\section}{0pt}{10pt}{5pt}
 \\setlist[itemize]{leftmargin=10pt}
+
+\\hypersetup{
+  breaklinks=true,
+  colorlinks=true,
+  allcolors=x-acs-dark-blue,
+  bookmarksnumbered=true,
+  bookmarksopen=true
+}
+\\renewcommand{\\UrlFont}{\\ttfamily \\scriptsize}
+
+\\usemintedstyle{borland}
+\\definecolor{code_bg}{rgb}{.95, .95, .95}
+\\definecolor{out_bg}{rgb}{.95, .95, .85}
+\\definecolor{inv}{HTML}{FFFFFE}
 \\definecolor{x-acs-dark-red}{HTML}{CC0000}
 \\definecolor{x-acs-dark-blue}{HTML}{0033CC}
 \\pagenumbering{gobble}
-\\newcommand{\\sep}{\\textbf{|} }" t )
 
+\\newcommand{\\sep}{\\textbf{|} }
+
+\\newcommand{\\sub}[1]{\\textsubscript{#1}}
+\\newcommand{\\super}[1]{\\textsuperscript{#1}}
+
+\\newcommand{\\xmark}{\\ding{55}}
+\\newcommand{\\vmark}{\\ding{51}}
+\\newcommand{\\qmark}{\\textbf{-}}
+\\newcommand{\\cmarc}{\\textbf{$\\circ$}}"))
+  (org-latex-pdf-process '("%latex -shell-escape -interaction nonstopmode -output-directory %o %f"
+			   "%latex -shell-escape -interaction nonstopmode -output-directory %o %f"
+			   "%latex -shell-escape -interaction nonstopmode -output-directory %o %f"))
+
+  :config
   (add-to-list 'org-publish-project-alist
 	       '("pdf"
 		 :base-directory "."
@@ -98,19 +139,10 @@
 		 :recursive t
 		 :publishing-function org-latex-publish-to-pdf
 
-		 :author ""
 		 :latex-class "article"
 		 :latex-class-options "[a4paper,10pt]"
-		 :latex-hyperref-template "\\hypersetup{
-  colorlinks=true,
-  linkcolor=x-acs-dark-blue,
-  filecolor=x-acs-dark-blue,
-  urlcolor=x-acs-dark-blue
-}
-"
+		 :latex-hyperref-template nil
 		 :section-numbers nil
-		 :with-creator nil
-		 :with-date nil
 		 :with-special-strings nil
 		 :with-statistics-cookies nil
 		 :with-toc nil
