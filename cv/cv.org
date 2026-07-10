@@ -1,6 +1,6 @@
 #+title: Curriculum Vitae
 #+author: Sidney PEPO
-#+date: [2026-07-05 Sun]
+#+date: [2026-07-10 Fri]
 
 #+begin_export latex
 \placetextbox{0.5}{0.95}{l}{
@@ -53,14 +53,15 @@
 # 3. Achievements
 # 4. What I can offer
 
-*/Detail-oriented cybersecurity researcher with a strong 10-year background in
-SecOps, focused on Purple Team operations, specialized in the investigation of
-critical widely deployed computational entities. Experienced in collaborating to
-complex projects by adopting the leading industry standards for continuous
-evaluation, deployment and management of network systems and services. Proven
-ability to mitigate threats, improve infrastructure resilience and investigate
-barely known security measures up to chipset-level. Committed to solve problems
-and lift up the quality baseline of results./*
+*/Detail-oriented cybersecurity researcher with 4+ years of practical experience
+driven by a strong 10-year background in SecOps, focused on Purple Team
+operations, specialized in the investigation of critical widely deployed
+computational entities. Experienced in collaborating to complex projects by
+adopting the leading industry standards for continuous evaluation, deployment
+and management of network systems and services. Proven ability to mitigate
+threats, improve infrastructure resilience and investigate barely known security
+measures up to chipset-level. Committed to solve problems and lift up the
+quality baseline of results./*
 
 * Education
 :PROPERTIES:
@@ -84,7 +85,7 @@ and lift up the quality baseline of results./*
 :END:
 - *2024-01 -- Present |* /LaTARC Research Lab/ *|* Natal, Brazil
 
-  *SecOps & Researcher*
+  *Cybersecurity Engineer & Researcher*
   + Advanced the state-of-art of cybersecurity by developing and collaborating
     to 5+ research projects. Relevant subjects are:
     * Analysis and exploitation of kernel-space vulnerabilities.
@@ -123,8 +124,12 @@ and lift up the quality baseline of results./*
 | *Language* | *Proficiency*        | *CEFR* |
 | Portuguese | Native or bilingual  | C2     |
 | English    | Professional working | C1     |
-| Russian    | Elementary           | A1     |
 | Spanish    | Elementary           | A1     |
+# | Russian    | Elementary           | A1     | # If you are reading this,
+# please note that the reason why I am learning the Russian language is simple:
+# I like russian people and culture. And it is just that. But since sanctions
+# against Russia are getting more hostile, I had to omit this information in
+# order to avoid getting blacklisted. I am so, so, sorry for this((
 
 * Skills
 :PROPERTIES:
@@ -139,7 +144,7 @@ and lift up the quality baseline of results./*
   management, incident response, computer forensics, reverse engineering,
   malware analysis.
 
-- *Programming and development*: assembly (x86/x86_64 and ARMv8-A), C, Emacs
+- *Programming and development*: assembly (x86/amd64 and ARMv8-A), C, Emacs
   Lisp, Python, Ruby, Shell Script (bash and POSIX), VCS (Git), HTML5, CSS3,
   JavaScript/TypeScript, SQL.
 

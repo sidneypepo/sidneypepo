@@ -1,16 +1,17 @@
 #+title: README
 #+author: Sidney PEPO
-#+date: [2026-07-05 Sun]
+#+date: [2026-07-10 Fri]
 
 * Sidney PEPO
-*/Detail-oriented cybersecurity researcher with a strong 10-year background in/*
-*/SecOps, focused on Purple Team operations, specialized in the investigation of/*
-*/critical widely deployed computational entities. Experienced in collaborating to/*
-*/complex projects by adopting the leading industry standards for continuous/*
-*/evaluation, deployment and management of network systems and services. Proven/*
-*/ability to mitigate threats, improve infrastructure resilience and investigate/*
-*/barely known security measures up to chipset-level. Committed to solve problems/*
-*/and lift up the quality baseline of results./*
+*/Detail-oriented cybersecurity researcher with 4+ years of practical experience/*
+*/driven by a strong 10-year background in SecOps, focused on Purple Team/*
+*/operations, specialized in the investigation of critical widely deployed/*
+*/computational entities. Experienced in collaborating to complex projects by/*
+*/adopting the leading industry standards for continuous evaluation, deployment/*
+*/and management of network systems and services. Proven ability to mitigate/*
+*/threats, improve infrastructure resilience and investigate barely known security/*
+*/measures up to chipset-level. Committed to solve problems and lift up the/*
+*/quality baseline of results./*
 
 * Index of main links
 - Website: [[https://sidneypepo.com]]
