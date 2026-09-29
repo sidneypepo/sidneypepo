@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="1000"
+   height="1000"
+   viewBox="0 0 1000 1000"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="logo.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#ffffff"
+     borderopacity="1"
+     inkscape:showpageshadow="false"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="true"
+     inkscape:deskcolor="#b4b4b4"
+     inkscape:document-units="mm"
+     showborder="true"
+     borderlayer="true"
+     labelstyle="default"
+     inkscape:zoom="0.70710678"
+     inkscape:cx="512.65241"
+     inkscape:cy="486.48946"
+     inkscape:window-width="1580"
+     inkscape:window-height="816"
+     inkscape:window-x="10"
+     inkscape:window-y="28"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g4" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="base"
+     inkscape:groupmode="layer"
+     id="layer1"
+     style="display:none;fill:#000000;fill-opacity:1"
+     transform="translate(126.01101,-19.886624)"
+     sodipodi:insensitive="true">
+    <g
+       id="g37"
+       style="display:none;fill:#000000;fill-opacity:1"
+       inkscape:label="guides">
+      <rect
+         style="display:inline;fill:#000000;fill-opacity:1;stroke-width:1.98209;paint-order:stroke fill markers"
+         id="rect35"
+         width="20"
+         height="314.29697"
+         x="-315.45312"
+         y="-677.03522"
+         transform="scale(-1)" />
+      <rect
+         style="display:inline;fill:#000000;fill-opacity:1;stroke-width:1.98209;paint-order:stroke fill markers"
+         id="rect36"
+         width="20"
+         height="314.29697"
+         x="529.88672"
+         y="-569.75006"
+         transform="rotate(90)" />
+    </g>
+    <g
+       id="g35"
+       style="display:inline;fill:#000000;fill-opacity:1"
+       inkscape:label="icon">
+      <path
+         d="m 155.45312,449.88672 v 20 20 20 20 20 h 20 20 20 20 20 v -20 h -20 -20 -20 -20 v -20 -20 -20 h 20 20 20 20 v -20 h -20 -20 -20 -20 z"
+         style="fill:#000000;fill-opacity:1;stroke-width:0.5;paint-order:stroke fill markers"
+         id="path34" />
+      <path
+         d="m 195.45312,489.88672 v 20 h 20 20 20 20 v 20 20 20 h -20 -20 -20 -20 v 20 h 20 20 20 20 20 v -20 -20 -20 -20 -20 h -20 -20 -20 -20 z"
+         style="fill:#000000;fill-opacity:1;stroke-width:0.5;paint-order:stroke fill markers"
+         id="path35" />
+    </g>
+    <g
+       id="g5"
+       inkscape:label="typo">
+      <text
+         xml:space="preserve"
+         style="font-stretch:expanded;font-size:66.5779px;line-height:0;font-family:'IojetkaAile Nerd Font';-inkscape-font-specification:'IojetkaAile Nerd Font Expanded';text-align:start;letter-spacing:40.5px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000;fill-opacity:1;stroke-width:0.665779;paint-order:stroke fill markers"
+         x="308.12952"
+         y="589.35413"
+         id="text36"><tspan
+           sodipodi:role="line"
+           id="tspan36"
+           x="308.12952"
+           y="589.35413"
+           style="font-size:66.5779px;letter-spacing:40.5px;fill:#000000;fill-opacity:1;stroke-width:0.665779">PEPO</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-stretch:expanded;font-size:106.525px;line-height:0;font-family:'IojetkaAile Nerd Font';-inkscape-font-specification:'IojetkaAile Nerd Font Expanded';text-align:start;letter-spacing:-3.19574px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000;fill-opacity:1;stroke-width:1.1447;paint-order:stroke fill markers"
+         x="310.23343"
+         y="529.03461"
+         id="text37"><tspan
+           sodipodi:role="line"
+           id="tspan37"
+           x="310.23343"
+           y="529.03461"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:106.525px;font-family:'IojetkaAile Nerd Font';-inkscape-font-specification:'IojetkaAile Nerd Font Bold';letter-spacing:-3.19574px;fill:#000000;fill-opacity:1;stroke-width:1.1447">SIDNEY</tspan></text>
+    </g>
+  </g>
+  <g
+     inkscape:label="final"
+     inkscape:groupmode="layer"
+     id="g4"
+     style="display:inline;fill:#ff5050;fill-opacity:1"
+     transform="matrix(2.0961209,0,0,2.0961209,-283.92612,-589.74522)"
+     inkscape:export-filename="logo_dark.png"
+     inkscape:export-xdpi="300"
+     inkscape:export-ydpi="300">
+    <g
+       id="g2"
+       style="display:none;fill:#000000;fill-opacity:1"
+       inkscape:label="guides">
+      <rect
+         style="display:inline;fill:#000000;fill-opacity:1;stroke-width:1.49999;paint-order:stroke fill markers"
+         id="rect1"
+         width="20"
+         height="180.00018"
+         x="-315.45312"
+         y="-609.88672"
+         transform="scale(-1)" />
+      <rect
+         style="display:inline;fill:#000000;fill-opacity:1;stroke-width:1.98209;paint-order:stroke fill markers"
+         id="rect2"
+         width="20"
+         height="314.29697"
+         x="529.88672"
+         y="-569.75006"
+         transform="rotate(90)" />
+      <rect
+         style="display:inline;fill:#000000;fill-opacity:1;stroke-width:2.33737;paint-order:stroke fill markers"
+         id="rect6"
+         width="20"
+         height="437.07172"
+         x="589.88672"
+         y="-592.52484"
+         transform="rotate(90)" />
+      <rect
+         style="display:inline;fill:#000000;fill-opacity:1;stroke-width:2.33737;paint-order:stroke fill markers"
+         id="rect7"
+         width="20"
+         height="437.07172"
+         x="429.88654"
+         y="-592.52484"
+         transform="rotate(90)" />
+      <rect
+         style="display:inline;fill:#000000;fill-opacity:1;stroke-width:1.49999;paint-order:stroke fill markers"
+         id="rect8"
+         width="20"
+         height="180.00018"
+         x="-155.45312"
+         y="-609.88672"
+         transform="scale(-1)" />
+      <rect
+         style="display:inline;fill:#000000;fill-opacity:1;stroke-width:1.49999;paint-order:stroke fill markers"
+         id="rect9"
+         width="20"
+         height="180.00018"
+         x="-612.52484"
+         y="-609.88672"
+         transform="scale(-1)" />
+    </g>
+    <g
+       id="g3"
+       style="display:inline;fill:#ff5050;fill-opacity:1"
+       inkscape:label="icon"
+       inkscape:export-filename="icon_dark.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300">
+      <path
+         d="m 155.45312,449.88672 v 20 20 20 20 20 h 20 20 20 20 20 v -20 h -20 -20 -20 -20 v -20 -20 -20 h 20 20 20 20 v -20 h -20 -20 -20 -20 z"
+         style="fill:#ff5050;fill-opacity:1;stroke-width:0.5;paint-order:stroke fill markers"
+         id="path2" />
+      <path
+         d="m 195.45312,489.88672 v 20 h 20 20 20 20 v 20 20 20 h -20 -20 -20 -20 v 20 h 20 20 20 20 20 v -20 -20 -20 -20 -20 h -20 -20 -20 -20 z"
+         style="fill:#ff5050;fill-opacity:1;stroke-width:0.5;paint-order:stroke fill markers"
+         id="path3" />
+    </g>
+    <g
+       id="g6"
+       inkscape:label="typo"
+       style="display:inline;fill:#ff5050;fill-opacity:1"
+       inkscape:export-filename="typo_dark.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300">
+      <text
+         xml:space="preserve"
+         style="font-stretch:expanded;font-size:66.5779px;line-height:0;font-family:'IojetkaAile Nerd Font';-inkscape-font-specification:'IojetkaAile Nerd Font Expanded';text-align:start;letter-spacing:40.5px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#ff5050;fill-opacity:1;stroke-width:0.665779;paint-order:stroke fill markers"
+         x="308.12952"
+         y="589.35413"
+         id="text3"><tspan
+           sodipodi:role="line"
+           id="tspan3"
+           x="308.12952"
+           y="589.35413"
+           style="font-size:66.5779px;letter-spacing:40.5px;fill:#ff5050;fill-opacity:1;stroke-width:0.665779">PEPO</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-stretch:expanded;font-size:106.525px;line-height:0;font-family:'IojetkaAile Nerd Font';-inkscape-font-specification:'IojetkaAile Nerd Font Expanded';text-align:start;letter-spacing:-3.19574px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#ff5050;fill-opacity:1;stroke-width:1.1447;paint-order:stroke fill markers"
+         x="310.23343"
+         y="529.03461"
+         id="text4"><tspan
+           sodipodi:role="line"
+           id="tspan4"
+           x="310.23343"
+           y="529.03461"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:106.525px;font-family:'IojetkaAile Nerd Font';-inkscape-font-specification:'IojetkaAile Nerd Font Bold';letter-spacing:-3.19574px;fill:#ff5050;fill-opacity:1;stroke-width:1.1447">SIDNEY</tspan></text>
+    </g>
+  </g>
+</svg>
