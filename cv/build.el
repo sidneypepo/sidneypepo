@@ -2,11 +2,11 @@
 ":" ; pushd "$(dirname ${0})"; emacs -Q --script "$(basename ${0})" -- "${@}"; exit ${?} # -*- emacs-lisp -*-
 ;;; build.el --- Build script for Org-made documents -*- lexical-binding: t; -*-
 
-;; Copyright (C) 2026 Sidney PEPO
+;; Copyright (C) 2026-2027 Sidney PEPO
 
 ;; Author: Sidney PEPO <sidneypepo@disroot.org>
 
-;; Version: 20260705
+;; Version: 20261229
 ;; Keywords: webpage, curriculum vitae, cv, resume
 
 ;; This file is not part of GNU Emacs.
@@ -47,8 +47,6 @@
 
 (use-package ox
   :ensure nil)
-(use-package ox-html
-  :ensure nil)
 (use-package ox-latex
   :ensure nil)
 (use-package ox-publish
@@ -58,6 +56,10 @@
   :custom
   (org-export-with-sub-superscripts '{})
   (org-latex-default-packages-alist '())
+  (org-latex-compiler "pdflatex")
+  (org-latex-pdf-process '("%latex -shell-escape -interaction nonstopmode -output-directory %o %f"
+			   "%latex -shell-escape -interaction nonstopmode -output-directory %o %f"
+			   "%latex -shell-escape -interaction nonstopmode -output-directory %o %f"))
   (org-latex-packages-alist '("\\usepackage[utf8]{inputenc}
 \\usepackage[T1]{fontenc}
 \\usepackage{mathptmx}
@@ -69,6 +71,7 @@
 
 \\usepackage[AUTO, en]{babel}
 \\usepackage[a4paper, top=19mm, left=12.925mm, right=12.925mm, bottom=43mm]{geometry}
+\\usepackage{fancyhdr}
 \\usepackage{eso-pic}
 \\usepackage{titlesec}
 \\usepackage{multicol}
@@ -76,6 +79,7 @@
 \\usepackage[skip=1pt, indent=10pt]{parskip}
 \\usepackage[inline]{enumitem}
 \\usepackage{caption}
+
 \\usepackage[square,numbers]{natbib}
 \\usepackage{hyperref}
 \\usepackage{minted}
@@ -99,6 +103,17 @@
 \\titlespacing*{\\section}{0pt}{10pt}{5pt}
 \\setlist[itemize]{leftmargin=10pt}
 
+\\definecolor{code_bg}{rgb}{.95, .95, .95}
+\\definecolor{out_bg}{rgb}{.95, .95, .85}
+\\definecolor{inv}{HTML}{FFFFFE}
+\\definecolor{x-acs-dark-red}{HTML}{CC0000}
+\\definecolor{x-acs-dark-blue}{HTML}{0033CC}
+
+\\pagestyle{fancy}
+\\fancyhf{}
+% \\fancyfoot[C]{\\thepage}
+\\renewcommand{\\headrulewidth}{0pt}
+
 \\hypersetup{
   breaklinks=true,
   colorlinks=true,
@@ -109,12 +124,6 @@
 \\renewcommand{\\UrlFont}{\\ttfamily \\scriptsize}
 
 \\usemintedstyle{borland}
-\\definecolor{code_bg}{rgb}{.95, .95, .95}
-\\definecolor{out_bg}{rgb}{.95, .95, .85}
-\\definecolor{inv}{HTML}{FFFFFE}
-\\definecolor{x-acs-dark-red}{HTML}{CC0000}
-\\definecolor{x-acs-dark-blue}{HTML}{0033CC}
-\\pagenumbering{gobble}
 
 \\newcommand{\\sep}{\\textbf{|} }
 
@@ -125,9 +134,6 @@
 \\newcommand{\\vmark}{\\ding{51}}
 \\newcommand{\\qmark}{\\textbf{-}}
 \\newcommand{\\cmarc}{\\textbf{$\\circ$}}"))
-  (org-latex-pdf-process '("%latex -shell-escape -interaction nonstopmode -output-directory %o %f"
-			   "%latex -shell-escape -interaction nonstopmode -output-directory %o %f"
-			   "%latex -shell-escape -interaction nonstopmode -output-directory %o %f"))
 
   :config
   (add-to-list 'org-publish-project-alist
